@@ -1,0 +1,7 @@
+{
+  "name": "github-profile-analyzer",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
